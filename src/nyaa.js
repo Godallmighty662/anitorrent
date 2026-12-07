@@ -18,7 +18,7 @@ async function rssSearch (query) {
   try {
     res = await httpGet(url)
   } catch (err) {
-    throw new Error('Cannot reach nyaa.si. Check your internet connection or try again later.')
+    throw new Error('Cannot reach nyaa.land. Check your internet connection or try again later.')
   }
   if (res.status === 429) {
     const err = new Error('429')
