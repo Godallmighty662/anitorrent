@@ -13,7 +13,7 @@
       "ALL"
     ],
     "nsfw": false,
-    "url": "aHR0cHM6Ly9zdWtlYmVpLm55YWEuc2kv",
+    "url": "aHR0cHM6Ly9zdWtlYmVpLm55YWEuc2k=",
     "description": "Searches https://sukebei.nyaa.si/ directly for anime torrents. Full firehose, string-search matched, strict episode filter.",
     "icon": "https://sukebei.nyaa.si//static/favicon.png",
     "update": "https://raw.githubusercontent.com/Godallmighty662/anitorrent/refs/heads/main/hayase/index.json",
