@@ -959,7 +959,7 @@ function pickItems(xml) {
 
 // src/nyaa.js
 var SOURCE_DEFAULT = "medium";
-var NYAA_BASE = "https://https://sukebei.nyaa.si/";
+var NYAA_BASE = "https://sukebei.nyaa.si";
 var ANIME_CATEGORY = "1_2";
 var RETRY_DELAYS = [1200, 3e3, 6e3];
 async function rssSearch(query) {
