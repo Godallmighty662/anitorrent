@@ -29,21 +29,21 @@ async function checkNyaaFeed(url) {
     res = await httpGet(url, { signal: ctrl.signal });
   } catch (err) {
     if (err.name === "AbortError") {
-      throw new Error("nyaa.land is slow to respond right now. This is temporary and usually clears in a minute. Searches will still work; the extension is fine, no reinstall needed.");
+      throw new Error("https://sukebei.nyaa.si/ is slow to respond right now. This is temporary and usually clears in a minute. Searches will still work; the extension is fine, no reinstall needed.");
     }
-    throw new Error("nyaa.land is currently unreachable. The extension will work again once the site is back, nothing to fix on your end.");
+    throw new Error("https://sukebei.nyaa.si/ is currently unreachable. The extension will work again once the site is back, nothing to fix on your end.");
   } finally {
     clearTimeout(timer);
   }
   if (res.status === 429) {
-    throw new Error("nyaa.land is rate-limiting requests. Wait a minute and toggle this extension off and on.");
+    throw new Error("https://sukebei.nyaa.si/ is rate-limiting requests. Wait a minute and toggle this extension off and on.");
   }
   if (!res.ok) {
-    throw new Error("nyaa.land returned HTTP " + res.status + ". The extension will work again once the site is back.");
+    throw new Error("https://sukebei.nyaa.si/ returned HTTP " + res.status + ". The extension will work again once the site is back.");
   }
   const text = await res.text();
   if (!text.includes("<rss") && !text.includes("<item>")) {
-    throw new Error("nyaa.land returned an unexpected response (likely a ddos-guard challenge). Try again in a minute; the extension will keep working when it clears.");
+    throw new Error("https://sukebei.nyaa.si/ returned an unexpected response (likely a ddos-guard challenge). Try again in a minute; the extension will keep working when it clears.");
   }
   return true;
 }
@@ -959,7 +959,7 @@ function pickItems(xml) {
 
 // src/nyaa.js
 var SOURCE_DEFAULT = "medium";
-var NYAA_BASE = "https://nyaa.land";
+var NYAA_BASE = "https://https://sukebei.nyaa.si/";
 var ANIME_CATEGORY = "1_2";
 var RETRY_DELAYS = [1200, 3e3, 6e3];
 async function rssSearch(query) {
@@ -968,7 +968,7 @@ async function rssSearch(query) {
   try {
     res = await httpGet(url);
   } catch (err) {
-    throw new Error("Cannot reach nyaa.land. Check your internet connection or try again later.");
+    throw new Error("Cannot reach https://sukebei.nyaa.si/. Check your internet connection or try again later.");
   }
   if (res.status === 429) {
     const err = new Error("429");
