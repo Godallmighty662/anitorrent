@@ -14,7 +14,7 @@
     ],
     "nsfw": false,
     "url": "aHR0cHM6Ly9ueWFhLmxhbmQ=",
-    "description": "Searches nyaa.si directly for anime torrents. Full firehose, string-search matched, strict episode filter.",
+    "description": "Searches nyaa.land directly for anime torrents. Full firehose, string-search matched, strict episode filter.",
     "icon": "https://nyaa.land/static/favicon.png",
     "update": "https://raw.githubusercontent.com/Godallmighty662/anitorrent/refs/heads/main/hayase/index.json",
     "code": "https://raw.githubusercontent.com/Godallmighty662/anitorrent/refs/heads/main/dist/nyaa.js"
@@ -94,8 +94,8 @@
     ],
     "nsfw": false,
     "url": "aHR0cHM6Ly9ueWFhLnNp",
-    "description": "English dub uploads from Yameii on nyaa.si. Single-uploader source, highly consistent quality. IRC: #Yameii@irc.rizon.net.",
-    "icon": "https://nyaa.si/static/favicon.png",
+    "description": "English dub uploads from Yameii on nyaa.land. Single-uploader source, highly consistent quality. IRC: #Yameii@irc.rizon.net.",
+    "icon": "https://nyaa.land/static/favicon.png",
     "update": "https://raw.githubusercontent.com/anh9000/anitorrent/main/hayase/index.json",
     "code": "https://raw.githubusercontent.com/anh9000/anitorrent/main/dist/yameii.js"
   },
@@ -114,8 +114,8 @@
     ],
     "nsfw": false,
     "url": "aHR0cHM6Ly9ueWFhLnNp",
-    "description": "ToonsHub releases on nyaa.si. Title-prefix filter for the [ToonsHub] group. Wide coverage of currently-airing shows, both subbed and dual-audio variants. Group's Telegram: t.me/thtorrents.",
-    "icon": "https://nyaa.si/static/favicon.png",
+    "description": "ToonsHub releases on nyaa.land. Title-prefix filter for the [ToonsHub] group. Wide coverage of currently-airing shows, both subbed and dual-audio variants. Group's Telegram: t.me/thtorrents.",
+    "icon": "https://nyaa.land/static/favicon.png",
     "update": "https://raw.githubusercontent.com/anh9000/anitorrent/main/hayase/index.json",
     "code": "https://raw.githubusercontent.com/anh9000/anitorrent/main/dist/toonshub.js"
   }
