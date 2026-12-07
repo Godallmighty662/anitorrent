@@ -15,7 +15,7 @@
     "nsfw": false,
     "url": "aHR0cHM6Ly9ueWFhLmxhbmQ=",
     "description": "Searches nyaa.si directly for anime torrents. Full firehose, string-search matched, strict episode filter.",
-    "icon": "https://nyaa.si/static/favicon.png",
+    "icon": "https://nyaa.land/static/favicon.png",
     "update": "https://raw.githubusercontent.com/anh9000/anitorrent/main/hayase/index.json",
     "code": "https://raw.githubusercontent.com/Godallmighty662/anitorrent/refs/heads/main/dist/nyaa.js"
   },
