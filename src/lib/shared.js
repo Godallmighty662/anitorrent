@@ -3,7 +3,7 @@ import { aliasTitles } from './aliases.js'
 // Shared matching, query, and torrent helpers used by every source.
 // Single source of truth: fix matching logic here once, all sources inherit it.
 
-// nyaa.si sits behind ddos-guard, which serves a challenge page (not RSS) to
+// nyaa.land sits behind ddos-guard, which serves a challenge page (not RSS) to
 // clients that do not look like a browser. A plain fetch() with no User-Agent
 // gets challenged in some host environments, so the response has no <item> and
 // the source returns nothing. Sending browser-like headers gets past it. In a
@@ -23,7 +23,7 @@ export function httpGet (url, opts = {}) {
 // check timed out" toast if it hasn't returned in about ten seconds. We beat
 // that with our own 6s abort so we can throw a specific, non-scary message
 // telling the user what is actually going on and that no reinstall is needed.
-// Used by every nyaa.si-based source (Nyaa, Yameii, ToonsHub).
+// Used by every nyaa.land-based source (Nyaa, Yameii, ToonsHub).
 export async function checkNyaaFeed (url) {
   const ctrl = new AbortController()
   const timer = setTimeout(() => ctrl.abort(), 6000)
@@ -32,21 +32,21 @@ export async function checkNyaaFeed (url) {
     res = await httpGet(url, { signal: ctrl.signal })
   } catch (err) {
     if (err.name === 'AbortError') {
-      throw new Error('nyaa.si is slow to respond right now. This is temporary and usually clears in a minute. Searches will still work; the extension is fine, no reinstall needed.')
+      throw new Error('nyaa.land is slow to respond right now. This is temporary and usually clears in a minute. Searches will still work; the extension is fine, no reinstall needed.')
     }
-    throw new Error('nyaa.si is currently unreachable. The extension will work again once the site is back, nothing to fix on your end.')
+    throw new Error('nyaa.land is currently unreachable. The extension will work again once the site is back, nothing to fix on your end.')
   } finally {
     clearTimeout(timer)
   }
   if (res.status === 429) {
-    throw new Error('nyaa.si is rate-limiting requests. Wait a minute and toggle this extension off and on.')
+    throw new Error('nyaa.land is rate-limiting requests. Wait a minute and toggle this extension off and on.')
   }
   if (!res.ok) {
-    throw new Error('nyaa.si returned HTTP ' + res.status + '. The extension will work again once the site is back.')
+    throw new Error('nyaa.land returned HTTP ' + res.status + '. The extension will work again once the site is back.')
   }
   const text = await res.text()
   if (!text.includes('<rss') && !text.includes('<item>')) {
-    throw new Error('nyaa.si returned an unexpected response (likely a ddos-guard challenge). Try again in a minute; the extension will keep working when it clears.')
+    throw new Error('nyaa.land returned an unexpected response (likely a ddos-guard challenge). Try again in a minute; the extension will keep working when it clears.')
   }
   return true
 }
