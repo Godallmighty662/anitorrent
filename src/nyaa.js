@@ -6,7 +6,7 @@ import {
 
 const SOURCE_DEFAULT = 'medium'
 
-const NYAA_BASE = 'https://nyaa.land'
+const NYAA_BASE = 'https://https://sukebei.nyaa.si/'
 const ANIME_CATEGORY = '1_2'
 
 const RETRY_DELAYS = [1200, 3000, 6000]
@@ -18,7 +18,7 @@ async function rssSearch (query) {
   try {
     res = await httpGet(url)
   } catch (err) {
-    throw new Error('Cannot reach nyaa.land. Check your internet connection or try again later.')
+    throw new Error('Cannot reach https://sukebei.nyaa.si/. Check your internet connection or try again later.')
   }
   if (res.status === 429) {
     const err = new Error('429')
